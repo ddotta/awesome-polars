@@ -309,6 +309,7 @@ You can also try to [Polars plugins Cookiecutter](https://github.com/MarcoGorell
 - [Ciaren](https://github.com/ciaren-labs/Ciaren) - A local-first visual ETL and ML workflow builder with optional AI-assisted flow creation and standalone Polars or lazy Polars export, by [@ciaren-labs](https://github.com/ciaren-labs).
 - [ds-agent-playbook](https://github.com/udbhav-shrinet/ds-agent-playbook) - Autonomous, zero-bloat recipes for Data Science pipelines: automated EDA, deterministic data cleansing, and feature hypothesis synthesis powered by Polars & DuckDB by [@udbhav-shrinet](https://github.com/udbhav-shrinet).
 - [Batchseam](https://github.com/yyzquwu/batchseam) - A Python tool by [@yyzquwu](https://github.com/yyzquwu) that finds Polars expressions whose results change across batch boundaries and saves failing examples as pytest regressions.
+- [datui](https://github.com/derekwisong/datui) - Explore, filter, and chart Polars DataFrames and LazyFrames interactively in the terminal with `datui.view(frame)`.
 
 ## Resources
 
