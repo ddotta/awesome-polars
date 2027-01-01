@@ -362,6 +362,7 @@ You can also try to [Polars plugins Cookiecutter](https://github.com/MarcoGorell
 - [U.S. bank analysis with Polars and DuckDB](https://github.com/anshuman-pandey/us-bank-data/blob/v0.2.0/notebooks/05_polars_duckdb_bank_data.ipynb) - A runnable notebook on lazy Parquet scans, validated identity joins, missing-value handling, and SQL reconciliation using a frozen FDIC bank dataset.
 - [Weighted percentages with Polars](https://maestrogtm.com/linkedin-ad-format-study/polars/) - Calculate weighted and unweighted shares from a CSV, check repeated totals, and keep groups with zero matches using conditional aggregation in Python.
 - [Reading prediction market metadata in Polars](https://sardaukar.ai/docs/quickstart/) - Download a keyless Parquet sample and inspect Polymarket US series slugs and titles with Polars by [@sardaukardsb](https://github.com/sardaukardsb).
+- [Missing quotes in Polars and DuckDB](https://docs.feel.cash/developers-and-integrators/unpivot-missing-quotes) - Keep empty cells with `unpivot` and use an anti join to find the original keys lost when dropping nulls.
 
 ### Blog posts
 
