@@ -277,6 +277,7 @@ You can also try to [Polars plugins Cookiecutter](https://github.com/MarcoGorell
 - [plotlars](https://github.com/alceal/plotlars) `plotlars` is a Rust library designed to facilitate the integration between the Polars data analysis library and Plotly library.
 - [iban_validation](https://github.com/ericqu/iban_validation) A set of projects to facilitate validation of ibans and getting the bank identifier and branch identifier in Rust, Python and Polars by [@ericqu](https://github.com/ericqu).
 - [rusmlai](https://github.com/KartikAg13/rusmlai) - Rust library for tabular machine learning built on Polars, with an API that follows pandas, scikit-learn and seaborn names, by [@KartikAg13](https://github.com/KartikAg13).
+- [charton](https://github.com/wangjiawen2013/charton) - A lightweight, declarative plotting engine that accepts Polars DataFrames and renders charts via CPU or GPU, with a Rust API, CLI, and MCP server for AI agents, by [@wangjiawen2013](https://github.com/wangjiawen2013).
 
 ### R
 
